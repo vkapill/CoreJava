@@ -4,17 +4,10 @@ public class ReverseStringSentence {
 
 	public static void main(String[] args) {
 		
-		String str = "Java is a programming Language";
+		StringBuilder str = new StringBuilder("Java");
 		
-		String revStr = "";
-		
-		for (int i = str.length()-1; i >= 0; i--) {
-			
-			revStr = revStr + str.charAt(i); 
-			
-		}
-		
-		System.out.println(revStr);
+		StringBuilder str1 = str.reverse();
+		System.out.println(str);
 	}
 	
 }

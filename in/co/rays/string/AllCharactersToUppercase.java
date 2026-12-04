@@ -7,7 +7,7 @@ public class AllCharactersToUppercase {
 		String str = "kapil";
 				str = str.substring(1);
 		
-		String str = "java is a programming language";
+		String str1 = "java is a programming language";
 		
 		String element = "";
 		

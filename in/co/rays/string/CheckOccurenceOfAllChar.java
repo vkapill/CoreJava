@@ -7,7 +7,7 @@ public class CheckOccurenceOfAllChar {
 		String str = "kapil";
 
 		int[] charCount = new int[str.length()];
-		
+
 		boolean[] printed = new boolean[str.length()];
 
 		for (int i = 0; i < str.length(); i++) {
@@ -18,12 +18,11 @@ public class CheckOccurenceOfAllChar {
 
 					charCount[i] = charCount[i] + 1;
 				}
-            }
+			}
 		}
-		
+
 		for (int i = 0; i < str.length(); i++) {
-			
-			if ()
+
 			System.out.println(str.charAt(i) + " = " + charCount[i]);
 		}
 	}
